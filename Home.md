@@ -4,8 +4,6 @@ Welcome to the SoftSysDocileDolphins wiki!
 
 **Projects:**
 
-Project 1: 
-
-[3D Bouncing Ball](https://github.com/tedmcn/SoftSysDocileDolphins/blob/master/README.md)
+*Project 1:*  [3D Bouncing Ball](https://github.com/tedmcn/SoftSysDocileDolphins/blob/master/README.md)
 
 
